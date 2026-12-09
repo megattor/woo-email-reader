@@ -1,13 +1,20 @@
 name: Extract emails
 
-# Two ways to start it:
-#  1. Actions tab -> "Extract emails" -> "Run workflow", paste a link to a PDF.
-#  2. Upload a PDF into the pdfs/ folder (runs automatically).
+# Three ways to start it:
+#  1. Big PDFs: Releases -> "Draft a new release", attach the PDFs, publish (runs automatically).
+#  2. Actions tab -> "Extract emails" -> "Run workflow", paste link(s) to PDFs.
+#  3. Small PDFs (under 25 MB): upload into the pdfs/ folder (runs automatically).
 on:
+  release:
+    types: [published]
   workflow_dispatch:
     inputs:
       pdf_url:
         description: "Link(s) to Woo PDFs, separated by spaces. Leave empty to process the PDFs in the pdfs/ folder."
+        required: false
+        default: ""
+      release_tag:
+        description: "Or: the tag of a release whose attached PDFs should be read (e.g. pdfs-1)"
         required: false
         default: ""
       csv:
@@ -20,7 +27,7 @@ on:
       - "pdfs/**.PDF"
 
 permissions:
-  contents: write   # lets the workflow save the results into output/
+  contents: write   # lets the workflow read release files and save results into output/
 
 concurrency:
   group: extract-emails
@@ -29,9 +36,11 @@ concurrency:
 jobs:
   extract:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}   # save results to main, also for release runs
 
       - name: Install Tesseract OCR with Dutch
         run: |
@@ -46,40 +55,58 @@ jobs:
       - name: Install Python packages
         run: pip install -r requirements.txt
 
-      - name: Read the emails
+      - name: Collect the PDFs
         env:
+          GH_TOKEN: ${{ github.token }}
           PDF_URL: ${{ inputs.pdf_url }}
-          MAKE_CSV: ${{ inputs.csv }}
+          RELEASE_TAG: ${{ github.event.release.tag_name || inputs.release_tag }}
         run: |
           shopt -s nullglob nocaseglob
-          extra=()
-          if [ -n "$PDF_URL" ]; then
-            read -ra files <<< "$PDF_URL"   # one or more links, separated by spaces
+          mkdir -p incoming
+          if [ -n "$RELEASE_TAG" ]; then
+            echo "Downloading the PDFs attached to release $RELEASE_TAG"
+            gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "*.pdf" --pattern "*.PDF" --dir incoming
+            printf '%s\n' incoming/*.pdf > todo.txt
+          elif [ -n "$PDF_URL" ]; then
+            read -ra links <<< "$PDF_URL"   # one or more links, separated by spaces
+            printf '%s\n' "${links[@]}" > todo.txt
           else
-            files=(pdfs/*.pdf)
-            extra+=(--skip-done)
+            printf '%s\n' pdfs/*.pdf > todo.txt
           fi
-          if [ ${#files[@]} -eq 0 ]; then
-            echo "::error::No PDF to read. Paste a link in 'Run workflow', or upload a PDF to the pdfs/ folder."
+          sed -i '/^$/d' todo.txt
+          if [ ! -s todo.txt ]; then
+            echo "::error::No PDF to read. Attach PDFs to a release, paste links in 'Run workflow', or upload PDFs to the pdfs/ folder."
             exit 1
           fi
-          [ "$MAKE_CSV" = "true" ] && extra+=(--csv)
-          python woo_email_reader.py "${files[@]}" --out output "${extra[@]}"
+          echo "To read:"; cat todo.txt
 
-      - name: Save results to the repository
+      - name: Read the emails (results are saved after each PDF)
+        env:
+          MAKE_CSV: ${{ inputs.csv }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add output
-          if git diff --cached --quiet; then
-            echo "No new results."
-          else
-            git commit -m "Extracted emails"
-            git pull --rebase
-            git push
-          fi
+          extra=(--skip-done)
+          [ "$MAKE_CSV" = "true" ] && extra+=(--csv)
+          failed=0
+          while IFS= read -r pdf; do
+            echo "::group::$pdf"
+            if python woo_email_reader.py "$pdf" --out output "${extra[@]}"; then
+              git add output
+              if ! git diff --cached --quiet; then
+                git commit -q -m "Extracted emails: $(basename "$pdf")"
+                git pull -q --rebase && git push -q
+              fi
+            else
+              echo "::warning::Could not read $pdf"
+              failed=1
+            fi
+            echo "::endgroup::"
+          done < todo.txt
+          exit $failed
 
       - name: Make results downloadable
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: emails
