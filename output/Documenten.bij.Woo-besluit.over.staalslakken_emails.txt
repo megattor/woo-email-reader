@@ -1,0 +1,953 @@
+Source: Documenten.bij.Woo-besluit.over.staalslakken.pdf
+Redactions: [REDACTED <Woo ground>], e.g. 5.1.2e = personal data, 'buiten verzoek' = outside the scope of the request.
+
+======================================================================
+DOCUMENT 0004 (PDF page 35-41)
+======================================================================
+
+—=RE Gemeente Rotterdam onderwerp: Reactie Rotterdam Regeling
+bodemkwaliteit 2021
+
+Bezoekadres: De Rotterdam
+Wilhelminakade 179, Rotterdam
+Postadres: Postbus 1130
+3000 BC Rotterdam
+Internet: rotterdam.nl
+
+Retouradres: Postbus 1130, 3000 BC Rotterdam Van: 5.1.26
+wo . Telefoon: 5.1.28
+Ministerie van Infrastructuur en Waterstaat
+E-mait: 5.1.26 rotterdam.nl
+Postbus 20901 Ons kenmerk: AS21/00618, 21/00518
+2500 EX Den Haag
+Datum: 29 april 2021
+
+Geachte heer of mevrouw,
+
+Met deze brief reageer ik namens de gemeente Rotterdam op de Regeling bodemkwaliteit
+2021, welke mede door uw ministerie ter consultatie beschikbaar is gesteld. De in deze brief
+opgenomen standpunten zijn in overleg met de regionale partners (zoals de DCMR
+Milieudienst Rijnmond en het Havenbedrijf Rotterdam N.V.) opgesteld. De algemene
+opmerkingen zijn opgenomen in de brief. De detailopmerkingen staan in bijlage 1.
+
+Beperkte scope van de aanpassingen
+U geeft aan dat de doelstelling van de regeling is om zoveel mogelijk beleidsneutraal over te
+gaan. Mogelijke aanpassingen in relatie tot PFAS, het Kwalibo-stelsel of een gewijzigd
+toetsingskader voor diepe plassen heeft u bewust niet meegenomen. De gemeente Rotterdam
+vindt het een gemiste kans wanneer een aantal belangrijke onderwerpen in de voorliggende
+regeling niet wordt aangepast op grond van uitgevoerde evaluaties (zoals van Kwalibo en
+granuliet) en aangepaste normenstelsels (zoals van PFAS).
+
+Schrappen van gedetailleerde instructies
+Het vervallen van de verplichting tot het gebruik van onder andere de Richtlijn voor het
+opstellen van bodemkwaliteitskaarten en de Risicotoolbox Bodembeheer is niet wenselijk. Dit
+gaat onder meer in tegen de aanbevelingen uit de procesevaluatie granuliet voor een formeler
+en praktisch toepasbaar handhavingskader. Het zorgt voor vermindering van eenduidigheid
+van verantwoordelijkheden en meer differentiatie en het verkleint de kans op een gelijk
+speelveld.
+
+Toepassing bouwstoffen als grondvervanging
+De verwachting is dat in de toekomst meer gebruik zal worden gemaakt van bouwstoffen als
+vervanging voor grond als ophoogmateriaal en in werken. Het gebruik van deze bouwstoffen
+dient op een duurzame wijze te gebeuren. Daarom is het noodzakelijk dat er normen worden
+opgesteld voor veilige toepassing. Een registratieplicht is noodzakelijk om deze normen te
+handhaven (waar, hoe, hoeveel, welke kwaliteit en vooral wie verantwoordelijk is voor de
+toepassing).
+
+Blad: 20
+Datum: 29 april 2021 RR
+
+Stand-still principe
+De verruiming van het verspreidingsgebied voor baggerspecie tot maximaal 10 km van het
+oppervlaktewaterlichaam heeft gevolgen. Toepassing van baggerspecie zal vaker in de
+categorie ‘verspreiding van baggerspecie’ vallen, zonder dat getoetst wordt aan de kwaliteit
+van de ontvangende bodem. Dit maakt een verslechtering van de bodemkwaliteit mogelijk,
+zodat niet wordt voldaan aan het stand-still principe.
+
+Indien nodig lichten mijn collega's en ik graag de voorliggende reactie toe.
+
+Hoogachtend,
+
+5.1.2e
+
+5.1.2e
+5.1.2e
+
+Bijlage 1:
+Vragen en detailopmerkingen.
+
+Blad: 20
+Datum: 29 april 2021 RR
+
+Bijlage 1: Vragen en detailopmerkingen bij Regeling bodemkwaliteit 2021
+
+Regeling bodemkwaliteit 2021 en bijlagen
+De gebruikte terminologie is niet overal geheel duidelijk of uniform, bijvoorbeeld met
+betrekking tot gehalte en/of concentratie. Een mogelijkheid is gehalte voor grond en
+concentratie voor grondwater. Er wordt ook gesproken over “emissies, concentraties, gehalten
+of waarden”. Elders staat: “de concentraties van de stoffen die in bijlage B zijn vermeld, en de
+gehalten of waarden van andere parameters...”. Ook de term “concentratiewaarden” komt
+voor. Zijn dat weer een soort maximale waarden? Waarom is de term maximale waarde
+komen te vervallen? Er wordt ook gesproken over “bovengrens van de kwaliteitsklasse
+‘landbouw/natuur”. Is dat geen concentratiewaarde?
+
+Nota van toelichting Regeling Bodemkwaliteit 2021
+§ 2.6 ad 3: Schrappen van gedetailleerde instructies over hoe andere overheden taken
+of bevoegdheden moeten uitoefenen (pagina 12)
+Het vervallen van de verplichting tot het gebruik van de o.a. de Richtlijn voor het opstellen van
+bodemkwaliteitskaarten en de Risicotoolbox Bodembeheer is niet wenselijk. Dit gaat onder
+andere in tegen aanbevelingen uit de procesevaluatie granuliet voor een formeler en praktisch
+toepasbaar handhavingskader. Het zorgt voor vermindering van eenduidigheid van
+verantwoordelijkheden en zorgt voor meer differentiatie en het gaat een gelijk speelveld tegen.
+De totstandkoming van het tijdelijk handelingskader PFAS heeft laten zien dat te veel
+differentiatie ongewenst is en decentralisatie grenzen kent.
+
+§ 2.7 ad 1: Invoering van kwaliteitseisen voor grond en baggerspecie met het oog op het
+toepassen in een diepe plas (pagina 14)
+In het verlengde van kwaliteitseisen voor toepassingen van grond en baggerspecie in een
+diepe plas ontbreken aanpassingen zoals aanbevolen in de procesevaluatie granuliet. Daarin
+wordt geadviseerd per project, al voor vergunningverlening door de provincie, een bestuurlijke
+stuurgroep in te stellen. Hoe wordt geborgd dat de conclusies en aanbevelingen uit
+voornoemde procesevaluatie worden opgevolgd?
+
+§ 2.7 ad 3: Afschaffing regels voor IBC-toepassingen als bouwstoffen (pagina 14)
+In de praktijk blijkt dat het opwerken van AVI bodemas / AEC bodemas tot een bouwstof die
+voldoet aan de kwaliteitseisen voor vormgegeven en niet-vormgegeven bouwstoffen complex
+is en het lijkt het op dit moment onduidelijk of dit goed werkbaar is. Tot hier meer ervaring mee
+is en er meer duidelijkheid is mijn verzoek om vanuit voorzorg de regels voor
+IBC-toepassingen niet aan te passen. Hoe wordt omgegaan met eventuele andere
+IBC-bouwstoffen niet zijnde AVI bodemas / AEC bodemas?
+
+§ 2.7 ad 3, punt 4: De geldigheid van het recht om voor partijen van een product een
+fabrikanteigenverklaring af te geven is beperkt tot 5 jaar (pagina 14, 15)
+Hiermee wordt niet voorkomen dat toepassingen van opgewerkte AVI bodemas / AEC
+bodemas die onwenselijk zijn toch plaatsvinden. Hoe wordt wel geborgd dat dergelijke
+onwenselijke toepassingen plaatsvinden?
+
+§ 2.7 ad 3, punt 5: Maximale partijgrootte van 10.000 ton (pagina 15)
+Hiermee wordt niet voorkomen dat toepassingen van opgewerkte AVI bodemas / AEC
+bodemas die onwenselijk zijn toch plaatsvinden. Hoe wordt wel geborgd dat dergelijke
+onwenselijke toepassingen plaatsvinden? Wat is de rol vanuit het Rijk via de Regeling
+bodemkwaliteit en het stelsel waarbinnen dit plaatsvindt?
+
+Datum: 29 april 2021 RT
+Blad: ne
+
+§ 2.8 Inhoudelijke wijzigingen van de Regeling bodemkwaliteit die bij de herziening niet
+zijn meegenomen (pagina 16)
+De gemeente Rotterdam vindt het een gemiste kans om in de voorliggende regeling niet te
+wijzigen voor een aantal belangrijke onderwerpen onder andere op basis van diverse
+evaluaties (Kwalibo en granuliet) en aangepaste normenstelsels (o.a. PFAS).
+
+Het voorstel is om de uitkomsten van de diverse evaluaties (Kwalibo, procesevaluatie
+granuliet, de evaluatie van het tijdelijk handelingskader PFAS en LessonsLearned uit de
+PopUp Opkomende stoffen) te verwerken in de regeling en zo de conclusies en aanbevelingen
+te borgen.
+
+Daarnaast is het verzoek om de onderstaande normenkaders alsnog op te nemen:
+e de invoering van een nieuw normstelsel (milieuhygiënisch toetsingskader) voor het
+toepassen van grond en baggerspecie in diepe plassen;
+e de normstelling voor PFAS;
+® de invoering van een gedetailleerd uitgewerkte systematiek voor het omgaan met niet
+genormeerde stoffen;
+e eventuele wijzigingen als gevolg van de discussie over het toepassen van granuliet in
+oppervlaktewater;
+* actualisatie van verwijzingen naar normdocumenten.
+
+§ 3.1 Inhoudelijke wijzigingen van de Regeling bodemkwaliteit die bij de herziening niet
+zijn meegenomen (pagina 18-20)
+Bij deze paragraaf heeft Rotterdam de onderstaande vragen:
+• Hoe wordt geregeld dat toepassingen van niet genormeerde stoffen kunnen worden
+tegengehouden? Of toegestaan indien dat wetenschappelijk en maatschappelijk
+verantwoord toch mogelijk blijkt? Aan welke voorwaarden moeten een onderbouwing
+daarvan voldoen?
+• Waarom is er geen koppeling tussen de kwaliteit van toe te passen bouwstoffen en de
+kwaliteit van de ontvangende bodem zoals voor granuliet en brekerszand?
+• Wat wordt bedoeld met andere relevante parameters?
+• Hoe wordt omgegaan met bijmengingen in grond, baggerspecie en bouwstoffen (zoals in
+opgewerkte AVI bodemas / AEC bodemas)?
+• Waarom wordt de verantwoordelijkheid alleen bij de toepasser gelegd? Wat is de rol
+vanuit het Rijk via de Regeling bodemkwaliteit en in het stelsel waarbinnen dit plaatsvindt?
+Hoe wordt vanuit het Rijk geborgd dat een dergelijke toepassing niet meer kan
+plaatsvinden?
+
+§ 3.2 Verschillende typen milieuverklaringen (pagina 20-25)
+Bij deze paragraaf heeft Rotterdam de onderstaande vragen:
+• Voor alle afzonderlijk mogelijke verklaringen:
+• Hoe wordt geborgd dat een verklaring eenmalig wordt gebruikt?
+• Hoe wordt geborgd dat bij splitsing de totale maximale hoeveelheid wordt
+aangehouden?
+• Pagina 23, tabel “Fabrikant-eigenverklaring (voor bouwstoffen en voor (in mindere mate)
+grond en baggerspecie)”: in voorgaande tabellen wordt ook telkens weergegeven wat er
+(moet worden) wordt afgegeven bij een product. Zoals bijvoorbeeld “afgeven
+milieuverklaring bodemkwaliteit” en “vervaardigen en afleveren van de gekeurde partij van
+het product met verklaring op grond van een partijkeuring”. Dat ontbreekt hier.
+• Pagina 24, tabel “Fabrikant-eigenverklaring (voor bouwstoffen en voor (in mindere mate)
+grond en baggerspecie)”: in voorgaande tabellen wordt ook telkens weergegeven wat er
+(moet worden) wordt afgegeven bij een product. Zoals bijvoorbeeld “afgeven
+milieuverklaring bodemkwaliteit" en “vervaardigen en afleveren van de gekeurde partij van
+het product met verklaring op grond van een partijkeuring”. Dat ontbreekt hier.
+• Pagina 25, daar staat 2x: “N.B. voor de bodem op een (ontvangende) bodemlocatie
+waarop grond of baggerspecie wordt toegepast, kan een verklaring op grond van een
+
+Blad: °°
+Datum: 29 april 2021 RR
+
+bodemonderzoek worden afgegeven. Hiervoor is niet een apart schema opgenomen.”
+Waarom is hiervoor geen apart schema voor opgenomen?
+
+§ 3.3.1 De erkende kwaliteitsverklaring en 3.3.2 De fabrikant-eigenverklaring (pagina 26 -
+Bij deze paragraaf heeft Rotterdam de onderstaande vragen:
+• Wat wordt er gedaan om te borgen dat praktijkvoorbeelden van toepassingen zoals eerder
+in deze toelichting zijn gegeven over thermisch gereinigde grond en praktijkvoorbeelden
+van toepassing rondom opgewerkte AVI bodemas / AEC bodemas niet meer voor kunnen
+komen? Waarom wordt uitgaande van deze systematiek toch de verantwoordelijkheid
+alleen bij de toepasser gelegd?
+• Wat is de rol van het Rijk via de Regeling bodemkwaliteit en het stelsel waarbinnen dit
+plaatsvindt?
+
+$ 3.4 Milieuverklaringen bodemkwaliteit voor bodemlocaties (pagina 29 - 31)
+Bij deze paragraaf heeft Rotterdam de onderstaande vragen:
+• Waarom wordt er verschil gemaakt in vooronderzoek ten behoeve van onderzoek van een
+te ontgraven partij en ten behoeve van onderzoek van de bodem op een te onderzoeken
+locatie?
+• Waarom hoeft de milieuverklaring bodemkwaliteit geen uitspraak te doen over de
+toepasbaarheid van de partij?
+• Waarom wordt hier alleen de onderbouwing gegeven op basis van kosten van onderzoek?
+
+§ 3.4.2 Verklaring op grond van bodemkwaliteitskaart (pagina 31 — 32)
+Het schrappen van regels voor het vaststellen van bodemkwaliteitskaarten gaat in tegen onder
+meer aanbevelingen uit de procesevaluatie granuliet voor een formeler en praktisch
+toepasbaar handhavingskader. Het zorgt voor vermindering van eenduidigheid van
+verantwoordelijkheden en voor differentiatie het gaat een gelijk speelveld tegen en is daarom
+niet wenselijk. Ook de totstandkoming van het tijdelijk handelingskader PFAS heeft laten zien
+dat te veel differentiatie ongewenst is en decentralisatie grenzen kent.
+
+§ 3.5 Inhoud milieuverklaring bodemkwaliteit (pagina 32 - 33)
+Bij deze paragraaf heeft Rotterdam de onderstaande vragen:
+e ls voor wat betreft bouwstoffen voldoende geborgd dat daar geen stoffen en/of materialen
+en-of bijmengingen in kunnen zitten die onwenselijk zijn dan wel een belasting vormen
+voor het milieu?
+• Waarom hoeft de milieuverklaring bodemkwaliteit geen uitspraak te doen over de
+toepasbaarheid van de partij? Waarom wordt de verantwoordelijkheid voor het toepassen
+van de juiste bodemkwaliteit alleen bij de toepasser gelegd? Een duidelijk kader stellende
+Rijksoverheid is belangrijk, zeker waar het stoffen en parameters betreft waarvoor geen
+kwaliteitseisen zijn gesteld. Zie verder de geleerde lessen uit het POP-UP project
+Opkomende Stoffen.
+• Wat is de onderbouwing voor het toestaan van een lichte overschrijding van de
+kwaliteitsklasse voor een beperkt aantal stoffen in grond of baggerspecie zonder gevolgen
+voor de kwaliteitsklasse? Is deze werkwijze voldoende duidelijk?
+
+$ 3.6 Vermelding van een specifieke kwaliteit van grond of baggerspecie (pagina 33 - 34)
+Zie opmerkingen paragraaf 3.1.
+
+§ 3.8 Omgaan met niet-genormeerde stoffen (pagina 35 - 36}
+Bij deze paragraaf heeft Rotterdam de onderstaande vragen:
+• Waarom hoeft de milieuverklaring bodemkwaliteit geen uitspraak te doen over de
+toepasbaarheid van de partij? Waarom wordt de verantwoordelijkheid hiervoor alleen bij
+de toepasser gelegd? Een duidelijk kader stellende Rijksoverheid is belangrijk, zeker waar
+het stoffen en parameters betreft waarvoor geen kwaliteitseisen zijn gesteld. Zie verder de
+geleerde lessen uit het POP-UP project Opkomende Stoffen.
+• Waarom wordt niet zoals in paragraaf 3.6 opgenomen dat als wel informatie over de
+
+Blad: 6/7
+Datum: 29 april 2021 Ry
+
+toepassingslocatie bekend is hierop kan worden geanticipeerd”?
+Wat is de status van de algemene methodiek voor het omgaan met niet genormeerde
+stoffen in de bodem. Waarom wordt deze methodiek niet verwerkt in deze Regeling
+Bodemkwaliteit? Praktijkvoorbeelden ten aanzien van PFAS hebben laten zien dat dat
+wenselijk is.
+Zie opmerkingen paragraaf 3.1.
+
+Hoofstuk 4 Toezicht en handhaving
+Zie opmerkingen paragraaf 3.1.
+
+Overige opmerkingen en vragen vanuit de gemeente Rotterdam:
+Aanmelding GBT's wijzigen. Nu kan het met 1 melding worden afgedaan. Vanuit de
+gemeente Rotterdam vinden wij dit niet wenselijk.
+Meer waarborgen zijn nodig voor grond/bouwstoffen voorkomend uit reinigingsprocessen.
+Betere borging van de correcte toepassing van uitloogbare grond/bouwstoffen is nodig
+(denk aan het staalslakkendossier).
+Waarom wordt het puin-/biimengingenpercentage van 20 procent en het asbestgehalte
+van 100 niet omlaag bijgesteld voor gevoelig gebruik als wonen met tuin,
+kinderspeelplaats, moestuin/volkstuin en voor landbouw/natuur?
+Voor plastic is het gezien de maatschappelijk relevante dossiers belangrijk om de
+toegestane bijmenging te herzien. Dan hoeft dat niet in elke gemeentelijke nota
+bodembeheer apart geregeld te worden.
+PFAS moet worden opgenomen in het standaard pakket. In de praktijk is dit feitelijk al de
+standaard geworden. INEV’s voor PFAS moeten worden opgenomen.
+Bodemloodkwaliteit moet worden meegenomen in onderzoek en normen. Zeker voor
+gevoelig gebruik (wonen met tuin, kinderspeelplaats, moestuin/volkstuin en voor
+landbouw/natuur). Ook verder aansluiten bij hetgeen hiervoor landelijk gehanteerd
+wordt/moet worden.
+Meer mogelijkheden voor het realiseren van grondwallen (niet GBT). Bijvoorbeeld een
+zichtwal rondom een bedrijventerrein als functionele toepassing.
+Is de systematiek van indeling in functies en daar aan gekoppelde normen geschikt voor
+niet genormeerde stoffen? Hoe kun je niet genormeerde stoffen inpassen in deze
+systematiek? Hoe kun je veranderende inzichten (zoals bijvoorbeeld ten aanzien van lood)
+inpassen in deze systematiek?
+De regeling wordt als complex ervaren door het grote aantal stappen dat nodig is om tot
+de juiste klasse te komen. Wellicht kan dit door een helder stroomschema verbeterd
+worden.
+Is gekeken naar de regels rondom uitloging en soortelijk gewicht en of deze aangepast
+moeten worden zodat op basis van die uitgangspunten berekend kan worden of
+bouwstoffen met een laag soortelijk gewicht milieu hygiënisch gezien verantwoord kunnen
+worden toegepast?
+Waarom worden toepassingen met immobilisaat niet geregisterd? Voorbeeld: hoe wordt
+geborgd dat klinkers of beton waarin AVI bodemas is verwerkt niet in een puinbreker
+terecht komen en de output weer elders wordt toegepast”?
+Is een afweging gemaakt of andere stoffen dan de stoffen die tot nu toe worden
+onderzocht ook belangrijk zijn om te onderzoeken (zoals bijvoorbeeld chloride)?
+
+Artikel 7.13 (voorwaarden waaraan de bodemkwaliteitskaart moet voldoen) (pagina 165}
+Hoe is de geldigheidsduur van een bodemkwaliteitskaart in het algemeen geregeld? En hoe is
+die geldigheid van een bodemkwaliteitskaart geregeld op het moment dat een
+Bodemkwaliteitskaart in een Omgevingsplan is opgenomen?
+
+Blad: >
+Datum: 29 april 2021 RR
+
+Bijlage B tabel 1 en 3b
+Waarom is er een verschil tussen de kwaliteitseisen uit bijlage B, tabel 1 en bijlage B, tabel
+3b? Beide gaan over het toepassen van baggerspecie. Tabel 3b laat toepassen van een
+kwaliteit toe die slechter kan zijn dan de ontvangen de bodem. Bovendien wordt voor het
+verspreiden van baggerspecie niet getoetst aan de kwaliteit van de ontvangende bodem.
+Indien deze interpretatie correct is dan lijkt dit een ongewenste situatie en kan verspreiden op
+de kant en ook toepassingen in de 10 km-zone leiden tot een verslechtering van de
+bodemkwaliteit.
+
+======================================================================
+DOCUMENT 0009 (PDF page 53-54)
+======================================================================
+
+Van: Maat, Loesde< 6.1.28 |@odnzkg.nl>
+Datum: vrijdag 30 sep. 2022 5:00 PM
+Aan: 5.1.26 ) - DGWB §.1.2e
+Kopie: Telder, Jeroen q 5.1.2e @odnzkg.nl>, 5.1.2e odnzkg.nl>
+Onderwerp: meldplicht staalslak landelijk regelen
+
+Beste | 51e),
+
+Goed elkaar onlangs bij het afscheid van even gesproken hebben.
+
+Ik kaartte toen kort aan de noodzaak voor een landelijke meldplicht voor staalslakken. Goed om dat wat
+nader te duiden, bij deze.
+
+Eerder stuurde mijn collega Jeroen Telder jou al het voornemen van de gemeente Amsterdam om een
+meldplicht te gaan opnemen in het omgevingsplan.
+Onderwijl heeft de Gemeente Amsterdam ons ook gevraagd een concreet voorstel te maken voor een
+meldplicht voor staalslakken. Waarna wij verwachten dat deze door Amsterdam zal worden opgenomen in
+het omgevingsplan. Er wordt zelfs gewerkt aan een voorbereidingsbesluit omgevingsplan, zodat de
+meldplicht op datum inwerkingtreding Omgevingswet van kracht wordt. Ook andere gemeenten in onze
+regio overwegen dit te gaan doen.
+
+Uiteraard zijn wij er blij mee dat er nu wat gebeurt op dat vlak. Dit omdat we zorgen hebben over
+toepassingen van staalslak waarbij niet aan de geldende regelgeving wordt voldaan met alle milieuschade
+van dien. Echter weten we niet waar in Nederland staalslak wordt toegepast.
+
+Het is echter niet doelmatig dat iedere individuele gemeente hiervoor actie moet ondernemen. En dit
+betreft alleen gemeenten in onze regio. Daarnaast verwachten wij dat in de verschillende regio's diverse
+gemeenten dit pas later gaan inzetten en tevens andere eisen gaan stellen in hun eventuele meldplicht.
+Daarmee wordt het een lappendeken aan toch net verschillende eisen en uiteraard oak veel gemeenten
+waar geen meldplicht geldt.
+
+Binnenkort is er bij ons op kantoor een vervolggesprek (over o.a. een landelijke melding- of
+vergunningplicht voor staalslakken) met jouw ministerie en de Wkbbb op de agenda.
+Wij zijn blij met elkaar in gesprek te zijn hierover, zeker omdat het voor een goede handhaafbaarheid en
+een gelijk speelveld voor bedrijven wenselijk is dat landelijk dezelfde meldingsplicht voor de toepassing van
+staalslakken(mengsels) gaat gelden, inclusief een landelijk register (voor het mogelijk maken van
+verantwoord hergebruik). Hetzelfde geldt overigens ook voor grondstabilisatie (en mogelijke ook voor
+andere nsicovolle bouwstoffen).
+
+Tevens goed om te zien dat er bij deze gesprekken ook aandacht is voor het opzetten van een structuur
+waarin knelpunten vanuit de praktijk van toezicht en handhaving met landelijke impact besproken kunnen
+worden.
+
+We zijn dus aan de slag, dat is mooi. Wel heb ik zorgen over het tempo, en wil ik aandacht vragen voor het
+z.s.m. in gang zetten van de procedures voor het veranderen van het Besluit activiteiten leefomgeving in
+deze, Hoor graag oe jij dat ziet,
+
+Hartelijke groet,
+
+Loes
+
+Loes de Maat
+Algemeen Directeur
+
+Oimgevingsdienst
+
+Telefoon
+E-mail: @odnzkg.nl
+
+Wil je een afspraak maken?
+Telefoon secretariaat: + 5.1.2e
+E-mail secretariaat: 5.1.2e @odnzkg.nl
+
+Bezoek- en postadres: Ebbehout 31, 1507 EA Zaandam
+
+ui Denk aan het milieu voor u besluit deze mail te printen!
+
+Aanvragen, meldingen, zienswijzen, klachten, verzoeken Wet openbaarheid van bestuur en
+verzoeken om informatie, kunnen uitsluitend via de daarvoor bestemde formulieren op digitale
+wijze worden ingediend en niet via dit e-mailadres. Als een digitaal formulier is ingediend wordt er
+een zaak aangemaakt in ons systeem. Verdere digitale communicatie vindt uitsluitend via de zaak
+plaats. Stukken of reacties die naar dit e-mailadres worden verzonden worden als niet ontvangen
+beschouwd, en er gaan geen wettelijke termijnen lopen. Informatie over de digitale werkwijze en de
+digitale bereikbaarheid van de Omgevingsdienst Noordzeekanaalgebied is beschikbaar op de website
+van de OD NZKG. Aan deze e-mail kunnen geen rechten worden ontleend. De Omgevingsdienst
+Noordzeekanaalgebied sluit iedere aansprakelijkheid uit die voortvloeit uit de elektronische
+verzending van dit bericht en de bijlage(n). De inhoud van dit e-mailbericht (en de bijlagen) is
+uitsluitend bestemd voor de geadresseerde(n). Ontvangt u dit bericht ten onrechte? Dan verzoeken
+wij u de afzender hierover te informeren en het bericht te verwijderen. De Omgevingsdienst
+Noordzeekanaalgebied staat er niet voor in dat de integriteit van dit bericht behouden is gebleven.
+Ook garanderen wij niet dat dit bericht en de bijlage(n) vrij is van virussen, niet is onderschept of
+vatbaar is geweest voor tussenkomst (door derden).
+
+======================================================================
+DOCUMENT 0011 (PDF page 59-60)
+======================================================================
+
+buiten verzoek
+
+Van: 5.1.28 ) - DGWB
+Verzonden: maandag 21 november 2022 09:41
+Aan: Postbus DGWB < 5.1.2i @minienw.nl>
+Onderwerp: RE: Reactie |5.1-2e| op email Loes de Maat
+
+Hoi,
+Dat snap ik. Goed dat je het checkt. [5.1.26] enb 12e zijn akkoord. Zie onder tekst uit reactie van [5.1.26 erste in| 5.4.25
+
+Groet,
+5.1.2e
+
+----- Oorspronkelijk bericht-----
+Van: 5.1.2i @minienm.nl < 5.1.21 @minienm.nl>
+Verzonden: woensdag 16 november 2022 07:42
+Aan: 5.1.2 )- DGWB <| §.1.2e \@minienw.nl>
+Onderwerp: 5.1.21 Eris een door u voltooide recordactie ongedaan gemaakt, Staalslakken, reactie naar
+ODNZKG en LWKBBB
+
+Opmerking:
+“woensdag 16 november 2022 om 07:40:28 (GMT+01:00)
+
+[REDACTED]
+r [REDACTED] [REDACTED] [REDACTED] ren [REDACTED] [REDACTED] [REDACTED] [REDACTED] [REDACTED] [REDACTED]. [REDACTED] [REDACTED] [REDACTED] van [REDACTED] am 5.1.2i
+[REDACTED]
+[REDACTED] 5.120 [REDACTED buiten verzoek]
+[REDACTED]
+
+“dinsdag 15 november 2022 om 23:41:09 (GMT+01:00) [| 5.1.28 | (DGWB):"
+
+[REDACTED] 5.1.21 [REDACTED]
+[REDACTED]
+[REDACTED] [REDACTED]
+[REDACTED]
+
+Er staat een recordactie voor u klaar in|s.12] Deze actie is opnieuw aan u toegewezen.
+
+Open bijgevoegde bijlage om in [si2]het bestand en de recordactie van record 5.1.2i te kunnen bekijken.
+Om de informatie en het bestand alleen te bekijken, kunt u de volgende link naar dd 8-121 bebruiken:
+5.1.21
+
+Dit e-mailbericht is automatisch gegenereerd door &12/ (01 Productie).
+Dit bericht kan informatie bevatten die niet voor u is bestemd. Indien u niet de geadresseerde bent of dit bericht abusievelijk aan
+u is toegezonden, wordt u verzocht dat aan de afzender te melden en het bericht te verwijderen. De Staat aanvaardt geen
+aansprakelijkheid voor schade, van welke aard ook, die verband houdt met risico's verbonden aan het elektronisch verzenden
+van berichten.
+This message may contain information that is not intended for you. If you are not the addressee or if this message was sent to
+you by mistake, you are requested to inform the sender and delete the message. The State accepts no liability for damage of
+any kind resulting from the risks inherent in the electronic transmission of messages.
+
+Van: Postbus DGWB \@minienw.nl> dq 5121
+Verzonden: maandag 21 november 2022 09:30
+Aan: 5.1.28 }-DGWB<<| 5.1.26 minienw.nl>
+CC: Postbus DGWB d 5.1.21 @minienw.nl>
+Onderwerp: RE: Reactie |§.12¢) op email Loes de Maat
+
+Dag| 5.1.20
+
+Ik se hoor het nn graag. tekst goedgekeurd? Mail namens [5.1.2e) verstuur ik pas als hij akkoord is met de inhoud.
+
+met vriendelijke groet,
+
+5.1.28
+Secretariaat directeur-generaal Water en Bodem
+
+Ministerie van Infrastructuur en Waterstaat
+Directoraat-Generaal Water en Bodem
+Postbus 20901 | 2500 EX | Den Haag
+Rijnstraat 8 [2515 XP | Den Haag
+5.14 5.1.26
+
+Van: 5.1.2e )-DGWB< 5.12e [@minienw.nl>
+Verzonden: maandag 21 november 2022 08:08
+Aan: Postbus DGWB < @minienw.nl>
+cc: D minienw.nl>; 5.1.26 ) - DGWB <q 6.1.26 | @minienw.nl>
+Onderwerp: Reactie |51.2¢) op email Loes de Maat
+
+Goedemorgen,
+
+Willen reactie jullie op een vanuit email de die mailbox op van vrijdag 30 bijgevoegde september mail 5.00 versturen uur heeft aan ontvangen. mevrouw Graa en! E nec (| _512e meenemen. | @odnzkg.nl). Het is een
+
+Alvast dank.
+
+Groet,
+
+| 5.1.28 |
+
+Ministerie van Infrastructuur en Waterstaat
+Directie Waterkwaliteit Ondergrond en Marien
+Rijnstraat 8 | 2515 XP | Den Haag
+Postbus 20901 | 2500 EX | Den Haag
+
+Bereikbaar op maldildolvr
+
+======================================================================
+DOCUMENT 0012 (PDF page 61)
+======================================================================
+
+To: Postbus DGW
+Cc: | 5.1.2e ) - DGWBI @minienw.nl]; 5.1.22 )-DGWBIL__5.1.2e @minienw.nl]
+From: 5.1.2e ) - DGWB
+Sent: Mon 11/21/2022 7:08:02 AM
+Subject: Reactie op email Loes de Maat
+Received: Mon 11/21/2022 7:08:04 AM
+TE VERSTUREN mail| s.1.2e jaan ODNZKG.docx
+
+Goedemorgen,
+Willen jullie vanuit de mailbox van |512e bijgevoegde mail versturen aan mevrouw De Maat __ 5.1.2e @odnzkg.nl). Het is een
+reactie op een email die 51de op vrijdag 30 september 5.00 uur heeft ontvangen. Graagjs.1.2e/n cc meenemen.
+Alvast dank.
+Groet,
+
+Ministerie van Infrastructuur en Waterstaat
+Directie Waterkwaliteit Ondergrond en Marien
+Rijnstraat 8 | 2515 XP | Den Haag
+Postbus 20901 | 2500 EX | Den Haag
+
+minienw.nl
+
+Bereikbaar op ma|di|do|vr
+
+======================================================================
+DOCUMENT 0015 (PDF page 68)
+======================================================================
+
+Voorstel in samenwerking tussen I&W DGWB en ODNL
+
+Onderwerp: Versterking (op korte termijn) van | IenW DGWB, Datum:
+toezicht op toepassingen van secundaire directeuren 9 juni 2023
+bouwstoffen (waaronder staalslakken) ODNL
+
+Aanleiding
+Bij toepassingen van secundaire bouwstoffen waaronder staalslakken treden geregeld ongewenste effecten
+op voor mens en milieu. Door directie I&W (DGWB) en directeuren ODNL is het initiatief genomen het
+mogelijk beleidstekort rondom toepassen van secundaire bouwstoffen waaronder staalslakken aan te
+pakken.
+
+Probleemschets
+Tijdens de inventarisatiefase van dit project kwam naar voren dat er veel speelt. Naast de milieuhygiënische
+problemen zien we dat de afzet van secundaire materialen stagneert. Dit komt mede doordat bij
+toepassingen van deze materialen er civieltechnische problemen ontstaan, de huidige stikstofproblematiek
+waardoor werken worden opgeschort en de hogere prijs voor schonere materialen.
+
+Herijking bodemregelgeving door het Ministerie van IenW
+De kaders voor de toepassing van secundaire bouwstoffen zijn onderdeel van een complex publiek-privaat
+stelsel. De bodemregelgeving, waaronder de kaders voor toepassing van secundaire bouwstoffen, dient ter
+bescherming van mens en milieu en is voor het laatst grondig herzien in 2008. De komende jaren wordt
+vanuit het ministerie aan de herijking van de bodemregelgeving gewerkt.
+
+Korte termijn voorstellen
+Vanuit het besef dat de herijking van de Bodemregelgeving een meerjarig traject is, is nagedacht over
+mogelijke acties, zoals een meldplicht, die op kortere termijn kunnen bijdragen aan de verbetering van
+toezicht op de toepassing van secundaire bouwstoffen.
+
+Advies en te nemen besluiten
+Om dit verder te concretiseren wordt binnen het kader van dit overleg tussen beleid en uitvoering
+geadviseerd om de volgende acties op te pakken en besluiten te nemen:
+De regie van de acties te organiseren, bij voorkeur bij het Ministerie van I&W DGWB
+(Juridisch) onderzoek naar mogelijkheden voor landelijke regels op korte termijn en anders een
+alternatief traject verkennen
+De koepels IPO/VNG/UVW te consulteren naast bredere maatschappelijke consultatie
+Inventarisatie van op korte termijn voor toezicht bruikbare acties uit de conclusies en
+aanbevelingen van diverse ILT Signalen, Kamerbrieven, Evaluaties, Notities en Memo's
+Op basis van bovenstaande opstellen van een handhavingsprotocol voor de toezichthouder op
+toepassingen van deze materialen
+Einddatum voor deze eerste fase, onderzoek meldingsplicht en opstellen protocol voorafgaand
+aan de invoering van de Omgevingswet per 1 januari 2024.
+
+======================================================================
+DOCUMENT 0022 (PDF page 74-75)
+======================================================================
+
+To: 5.1.28 } - DGWBIL_5:1-2e \@minienw.nl]
+From: 5.1.2e } - DGWB
+Sent: Tue 11/14/2023 9:20:09 PM
+Subject: FW: Directeurenoverleg staalslakken
+Received: Tue 11/14/2023 9:20:00 PM
+1 - 20231026 Nota IGT staalslakken (agendering 8 november 2023).docx
+
+§.1.2€ |,
+Ik had deze notitie graag willen afstemmen met de ILT en ben ook heel benieuwd naar de reflectie van HBJZ hierop. Een aantal
+redeneerlijnen in de notitie van de ILT over de reden om staalslakken afval te noemen en de bijbehorende gevolgen van die
+status komen niet overeen met de uitleg die ik heb gekregen/onthouden van 5.1.2e . Daarnaast blijft ook in deze notitie de
+onderbouwing bestaan dat de risico’s van staalslakken bij toepassing (refererend aan het RIVM rapport) onder meer bepalend
+zijn voor het als afval bestempelen van staalslakken. Hoewel het minder expliciet is dan in eerdere teksten blijf ik dat een
+gevoelige vinden. De lijn zou moeten zijn: staalslakken zijn afval als er geen afzet is en staalslakken zijn afval als ze onjuist
+worden toegepast] 5121521
+Twee belangrijkste vragen die bij mij over blijven zijn:
+• Kan de ILT staalslakken als afval bestempelen? En waarom worden staalslakken op dit moment in alle
+gevallen gezien als bijproduct? Mijn beeld is dat een restproduct zoals staalslak afval is tot er een nuttige toepassing
+voor gevonden wordt waarbij moet worden voldaan aan de eisen van de Bbk. Dat betekent dat bijvoorbeeld als er voor de
+berg staalslakken bij Tata geen afzet is dit als afval kan worden gezien. In 2017 heeft IenW een advies uitgebracht waarin
+wordt geoordeeld dat één type staalslak afkomstig van Tata Steel, die op een bepaalde manier worden behandeld en aan
+bepaalde eisen voldoen, als een bijproduct kan worden gezien in plaats van een afvalstof. Dit oordeel is een juridisch niet
+bindend advies over de status van een materiaal in één heel specifiek geval. Oftewel, niet alle staalslakken zijn
+automatisch bijproducten.
+• Wat betekent het als de ILT staalslakken als afval bestempelt? De ILT schrijft in de notitie dat door het als afval
+te bestempelen de ILT en lokale bevoegde gezagen meer zicht op staalslakken krijgen en meer grip op de eventuele
+toepassing. Voor DGWB is het van belang te weten op welke manier de bevoegde gezagen meer zicht krijgen op eventuele
+toepassing, omdat dit mogelijk kan helpen bij het voornemen en de toezegging om de positie van de bevoegd gezagen te
+versterken bij toepassingen van staalslakken.
+Ik hoop dat na morgen bovenstaande vragen nog verder uitgewerkt kunnen worden ten behoeve van het overleg met| 5.1.2e
+Groet,
+5.1.28
+5.1.26 )-Td —5.1.2e |@ilent.nl>
+nn
+
+Verzonden: dinsdag 14 november 2023 20:50
+Aan:| 512e |)-DGWBgq 512e |@minienw.nl;| 5-128 |(RWsBS){ 5-128 @rws.nb>;
+5.1.26 )-ILT 4 5.1.26 [@lLenT.nl>; 5.1.28 ) - HBJZ 4 512e \@minienw.nl>; 5.1.28 .
+( 5.1.2e )-DGMI 4 5.1.2e @minienw.nl>
+cc: 5.1.2e ) - DGMI < 5.1.2e @minienw.nl>;|____ 512e | DGWB 5.1.2e \@minienw.nl>; 5.1.2e],
+5.1.26 - ILT 6.1.26 @ilent.nl>
+Onderwerp: RE: Directeurenoverleg staalslakken
+Urgentie: Hoog
+Goedenavond allen,
+Misschien is er iets langs elkaar heen gegaan. kon inderdaad niet aanschuiven vanwege een ander overleg op hetzelfde
+tijdstip.
+Ik heb gesproken vanmiddag en ik kan haar vervangen / het standpunt van de ILT toelichten als dat nog nodig is.
+Indien dat wenselijk is kan ik (digitaal) aansluiten morgen.
+Ter voorbereiding stuur ik bij deze de interne notitie door die wij hebben gemaakt voor ons IG team.
+Hartelijke groet en fijne avond.
+Met vriendelijke groet,
+5.1.2e
+
+Inspectie Leefomgeving en Transport
+Ministerie van Infrastructuur en Waterstaat
+Bezoek adres: Rijnstraat 8 / 2515 XP Den Haag
+Postbus: 16191 / 2500 BD Den Haag
+
+Werkdagen Maandag, Dinsdag, Donderdag en Vrijdag
+
+5.1.2¢ ilent.nl
+Van: 5.1.28 }-DGWB<< 5.1.26 minienw.nl>
+Versonden: dinsdag 14 november 2023 19:54
+
+Aan: 5.1.2e (RWS BS) 4 5.1.2e @rws.nl>;| _ 5.12e |)-ILTS 52e @lLenT.nl>; 5.1.26 "
+5.12e |) - HBJZ< 5.1.2e @minienw.nl>; §.1.2e )- DGMI< §.1.28 @minienw.nl>
+cc: 5.1.2e ) -DGMI< 5.1.2e @minienw.nl>; 5.1.2e ) - ILT 5.1.26 ilent.nl>
+Onderwerp: RE: Directeurenoverleg staalslakken
+Deze afspraak wordt opnieuw ingepland omdat er geen vertegenwoordiger van de ILT bij kan zijn.
+Verzonden met BlackBerry Work
+(www. blackberry.com)
+
+======================================================================
+DOCUMENT 0025 (PDF page 86)
+======================================================================
+
+To: Ce: 5.1.2e 5.1.28 )-HBJZ[ ) - Si _5-12e 5.1.2e @minienw.nll; @ilent.nl] 5.1.2e )- DGWB[ 5-1.2e minienw.nl];| _5.1.2e
+((5.1.2e) 5.1.2e - |) DGMIJ - ILT __5.12e 5.1.2e _ |@minienw.nl]; @!LenT.nl];| 5.1.2e 5.1.2e | (RWS BS) |) - DGMIf 5.1.28 5.1.2e rus} @minienw.nl]; 5.1.2¢ 512),
+5.1.2¢ -DGWB[ 5.12e \@minienw.nl]
+From: | 512 _)-HBZ
+Sent: Thur 11/16/2023 9:41:52 AM
+Subject: Reactie op ILT nota staalslakken
+Received: Thur 11/16/2023 9:41:54 AM
+1-20231026 Nota IGT staalslakken (agendering 8 november 2023) HBJZ151123.docx
+
+Beste 5.1.2e |,
+Bijgaand de reactie van HBJZ op jullie nota. Het is vrij gedetailleerd maar samenvattend ziet HBJZ het als volgt:
+
+51.215,21
+
+Grt
+
+======================================================================
+DOCUMENT 0029 (PDF page 87)
+======================================================================
+
+To: 5.1.28 )-DGWB[ 512e \@minienw.nll. 5.1.28 ) - DGWBÍÍ 5.1.26 @minienw.nl]
+Cc: 5.1.2e ) - DGWBÍ 5.1.2e @minienw.nl]
+From: 5.1.28 } - DGWB
+Sent: Mon 11/27/2023 8:50:47 PM
+Subject: Input voor gesprek met directeuren
+Received: Mon 11/27/2023 8:50:49 PM
+Notitie beleidsopties staalslakken tbv directeurenoverleg 28nov.docx
+
+5.1.26 |,
+Hierbij stuur ik je de notitie met de beleidsopties voor de korte termijn in aanvulling op huidige regelgeving. 5.1.2e| heeft
+dezelfde notitie ontvangen. De ILT heeft een notitie voorbereid over hun opties vanuit hun inspectie rol en RWS doet dat voor
+opties in de uitvoering.
+Uit de notitie blijkt dat voor ons de meest logische optie voor de korte termijn is om de bestaande circulaire staalslakken
+een update te geven. De circulaire geeft duiding van de invulling van de zorgplicht.
+Verder wil ik je meegeven:
+• Algemeen:
+© Uitgangspunt moet zijn dat we allemaal graag een stap willen zetten om incidenten met staalslakken te
+voorkomen.
+© Richting {51.2e| kunnen we de opties bij elkaar zetten. Daarbij moeten we wel steeds terug naar welk ‘probleem’
+het handelingsperspectief oplost.
+• Beleidsmatig zijn we (DGWB) op zoek naar op korte termijn een handreiking doen om de zorgplicht beter te
+kunnen invullen.
+= De ILT zoekt naar meer grip en zicht op de stroom, onder meer voor import en export
+= RWS zoekt naar handelingsperspectief om binnen de contracten meer zeggenschap te hebben over welk
+materiaal wordt toegepast.
+• Afval:
+© ILT wil staalslakken als afval bestempelen. Voor ons (en de andere partijen aan tafel) zijn daarin een paar dingen
+belangrijk:
+• Vragen of de ILT bevestigt dat het per geval moet worden bekeken of het afval is en dat het niet om een
+generieke uitspraak gaat. Ambtelijk gaven ze aan dat het besef er is dat een generieke uitspraak niet kan. Ik
+heb meegeven dat het voor alle partijen een struikelblok is dat steeds terugkomt dat ‘de ILT staalslakken als
+afval wil bestempelen’ en dat de onderbouwing die daarbij hoort nogal nauw mikt. Dus niet: staalslakken zijn
+afval, want er is geen afzet en er zijn risico’s voor mens en milieu.
+= Dat goed in beeld wordt gebracht wat het betekent als staalslakken (per geval) als afval wordt beschouwd.
+Welke handelingsperspectief komt daar uit voort en wat betekent het voor het zicht op de toepassingen met
+staalslakken.
+• Niet specifiek in het bodembelang, maar ten aanzien van het gezamenlijk advies aan de stas: helder krijgen
+e gevolgen zijn voor Tata als de opgeslagen staalslakken als afval worden gezien. 5.1.1¢
+
+We zien elkaar morgen!
+Groet,
+5.1.28
+
+Ministerie van Infrastructuur en Waterstaat
+Directie Bodem Ruimte en Klimaatadaptatie
+Rijnstraat 8 | 2515 XP | Den Haag
+Postbus 20901 | 2500 EX | Den Haag
+
+M 5.1.26
+5.1.20 [@minienw.nl
+
+Bereikbaar op maldildolvr
+
+======================================================================
+DOCUMENT 0033 (PDF page 88-89)
+======================================================================
+
+To: 5.1.26 )-DGWB[ 5.1.26 @minienw.nl]; 5.1.26 ) - ILT §.1.2e \@lLenT.nl]; 5.1.26
+(_ 5.1.2e h-ILT 5.1.2e @ILenT.nl]; 5.1.2e )-ILTL_5.1-2e \@lLenT.nl: 5.1.2e -
+ILT 5.12e |@lLenT.nl]
+From: 5.1 2e ) -ILT
+Sent: Fri 12/15/2023 9:02:58 AM
+Subject: FW: Vervolg afspraak Staalslakken
+Received: Fri 12/15/2023 9:03:00 AM
+Nota ter informatie gesprek stas 3.0 (opm ILT).dacx
+
+Goedemorgen |5.1.2e|,
+Zojuist met [s 1.2 Bgprolen bij deze onze reactie
+Grt) 212e
+Van werner §.1.2e vrijdag 15 = ) nee - LT < 2023 5.1.2e 07:54 (@lLenT.nl>
+Aan: 5.1.2e ) -ILT< 5.1.2e @ilent.nl>; 5.1.2e ) - ILT 5.1.2e @lLenT.nl>;) 5-12e
+(Erze)-ur<l 512e |@tLentT.ni>
+Onderwerp: FW: Vervolg afspraak Staalslakken
+Idem
+Verzonden met BlackBerry Work
+(www.blackberry.com)
+Van: 5.1.28 )-ILT4 512e = = \@itenT.nl>
+Datum: donderdag 14 dec 2023 9:04 PM
+Aan:[| Onderwerp: 8.120 RE: Vervolg afspraak )-iTd 512e Staalslakken |@llent.nl>,[ 812e )-DGWB_5.1.2e |@minienw.nl>
+REEN Zoals afgesproken hierbij mijn punten voor de nota over staalslakken
+
+5.1.2i,5.2.1
+
+Succes!
+5.1.2e|,
+5.1.26
+
+De inspectie Leefomgeving en Transport werkt aan veiligheid, vertrouwen en duurzaamheid in transport, infrastructuur, milieu en
+wonen
+
+5.1.28 / 5.1.28 @ilent.nl
+
+Inspectie Leefomgeving en Transport
+Ministerie van Infrastructuur en Waterstaat
+Rijnstraat 8 | 2515 XP | Den Haag
+Postbus 16191 | 2500 BD | Den Haag
+
+5.1.2e @lLenT.nl
+http:/ Awww. ILenT.nl
+Van: 5.1.2e }-DGWB< 5.1.28 [@minienw.nl>
+Verzonden: donderdag 14 december 2023 16:26
+Aan: 5.1.26 } - DGWB 4 5.1.28 @minienw.nl>; 5.1.26 {RWS BS)
+<q 5.1.26 @rws.nl>; 5.1.28 ) - ILT 5.1.28 (@lLenT.nl>; 5.1.26 ) - HBJZ
+q 512e |@minienw.nl; 5.1.26 ) - DGWB 4 512e |@minienw.nl>; 5,1.2e ) - ILT
+q 5.1.26 @lLenT.nl>; 5.1.2e J-DGMIJ \@minienw.nl> 8.1.2e
+Onderwerp: RE: Vervolg afspraak Staalslakken
+
+Besten,
+Dank voor het constructieve overleg zojuist. Even ter bevestiging van de afspraken:
+- Aanvullingen (concrete voorstellen) op de notitie uiterlijk morgenochtend 09.00 uur (liefst eerder) bij 5.1,2e
+- past notitie aan en zet de vanmiddag gezamenlijk geformuleerde redeneerlijn centraal
+- Aangepaste notitie gaat morgenochtend (ca 10.00 uur) nog even op de mail naar en ondergetekende
+- Eventuele resterende aanpassingen worden daarna verwerkt en dan gaat de notitie naar§.124Stas
+Gr.|5-1.2e
+Verzonden met BlackBerry Work
+(www.blackberry.com)
+
+======================================================================
+DOCUMENT 0042 (PDF page 115)
+======================================================================
+
+To: 5.1.26 ) - ILT 5.1.26 @lLenT nl}; 5.1.28 ) - ILT 5.12e @lLenT nl]; 5.1.26
+5.12e 5.1.2e \@uvwnil ) -ILTÍ 512e |@uvw.nl] 5.1.2e @lLenT.nl]; 5.1.2e | GWE PPO)L___ 5.1.2e 5.1.26 ) - ILT @rws.nl]; 5.1.2e @ilent.nl];
+5.1.2e 5.1.26 \@rudutrecht.nl| rey 512e 5.1.26 \@rudutrecht.nl]; @prorail.nl],| 5.1.2e 5.1.26 5 provinciegroningen.nl] odra.nl 5.1.28 @odra.nl]; $.1.2e \@provinciegroningen.nll; [512
+5.1.2e || 512e \@odranij;| 512e ||5.1.2e l@katwijk.nl];[ §.1.2e l@Ovng.nlf §.1.2e l@vng.nl]: 5,1.2e ) -
+WVL) ary Slee 5.1.2e @rws.nl] @minienw.nl]; 5.1.2e ) - DGWBI 5.1.2e @minienw.nl]; 5.1.2e (RWS
+Cc: 5.1.2e (RWS WVL 5-12e @rws.ni]; 5.1.2e (RWS WVL 5-1.2e @rws.nl]; [5-12
+6.1.26] 512e \@rivm.nll
+From: 5.1.2e ) - DGWB
+Sent: Thur 3/28/2024 10:22:50 AM
+Subject: Verslag eerste bijeenkomst klankbordgroep Herijking Bodemregelgeving - Secundaire bouwstoffen
+Received: Thur 3/28/2024 10:22:00 AM
+2024-03-05 Verslag klankbordgroep - v1.0.docx
+
+Beste collega’s,
+
+In de bijlage staat het verslag van de eerste bijeenkomst van de klankbordgroep.
+
+In de komende bijeenkomst zullen we eerst stil staan bij de input uit de eerste bijeenkomst, en hoe die is opgenomen in de nieuwe
+lijst met knelpunten.
+Verder zullen we aak stilstaan bij de beleidsopties die we uiteindelijk willen voorleggen aan de staatssecretaris.
+
+Tot de 30°!
+
+Groeten,
+
+Ministerie van Infrastructuur en Waterstaat
+DG Water en Bodem
+Rijnstraat 8 | 2515 XP Den Haag
+
+5.1.28
+@minienw.nl
+
+======================================================================
+DOCUMENT 0045 (PDF page 126)
+======================================================================
+
+Vergadering: Beleid en Uitvoering Milieu (BUM)
+Datum vergadering: 4 juni 2024
+Agendapunt: 4a
+Onderwerp: Staalslakken
+Datum: 29 mei 2024
+
+Beschrijving:
+Toelichting
+Op 11 april 2024 is de Tweede Kamer geïnformeerd over het voornemen om het toezicht en de
+handhaving op toepassingen met staalslakken te versterken door het invoeren van een
+informatieplicht.
+Zoals ook in het vorige BUM-overleg is gewisseld is ODNL voorstander van de invoering van een
+meldplicht voor de toepassing van risicovolle secundaire bouwstoffen. Daarnaast leven er bij ODNL een
+aantal vragen over het huidige grondstoffen.
+
+Gevraagd besluit
+1. De werkgroep te vragen in gesprek te gaan over de vragen die er bij ODNL leven over het
+huidige voorstel.
+2. Het onderwerp Staalslakken af te voeren van de agenda van het BUM-overleg.
+
+======================================================================
+DOCUMENT 0047 (PDF page 128)
+======================================================================
+
+To: 5.1.2e @ilent.nl'] 5.1.2e ilent.nl]; 5.1.2e ))-ILT[ __ 512e _ \@lLenT.nl;
+5.1.2e 5.1.2e @uvw.nl' ental 5.1.2e 5.1.2e 5.1.2e @ilent.nl]: 5.1.2e 5.1,2e @ilentnrf @rws.nl __512e _ [@ilent.nl;
+5.12e 5.1.2e @rudutrecht.nl' @prorail.nl' 5.1.2e 5.1.2e @rudutrecht.nl]; @prorail.nl]; ee odra.nl' cea 5.1.2e @odra.nl]; 5.1.2e [5.1.2e rovinciegroningen.nl];
+5.1.2e §.1.2e if 5.1.2e |@katwijk.ni]; [5.1.2 yng. nit 5.1.2e 8 [@Ovng.nl; @minienw.nl]; 5.1.2e [2-12e )) -
+5.12e (@venlonl'| 5-12e |@venlo.nl]; 5.1.2e @denhaag.nl'| 5.1.28 @denh aag.nl]
+Cc: 5,1.2e |(RWS WVL)[ 5.1.2e @rws. ni]; 5.1.2e (RWS WVL)' 5.1.2e @rws.nl]; [5.1.2e| [5-1-2e
+5.1.2e it 1.2e @rivm.nl]
+From: 5.1.2e ) - DGWB
+Sent: Thur 6/6/2024 3:35:39 PM
+Subject: Verslag tweede bijeenkomst klankbordgroep Herijking Bodemregelgeving voor secundaire bouwstoffen
+Received: Thur 6/6/2024 3:35:00 PM
+2024-04-30 Verslag tweede bijeenkomst klankbordgroep.docx
+
+Beste collega’s,
+
+Hier is het verslag van de tweede bijeenkomst van de klankbordgroep.
+
+Nu de staatssecretaris met zwangerschapsverlof is en er over een aantal weken waarschijnlijk een nieuwe bewindspersoon zal zijn,
+is er besloten om pas na het zomerreces de Tweede Kamer in te lichten over de uitvoeringsknelpunten, aandachtspunten en de
+vervolgstappen binnen de herijking.
+
+Groeten,
+
+======================================================================
+DOCUMENT 0050 (PDF page 136-137)
+======================================================================
+
+sn a mn omm Omgevingsdienst NL
+mn
+
+Ministerie van Infrastructuur en Waterstaat Omgevingsdienst NL
+T.a.v. 5.1.26 Postbus 843
+Postbus 20901 3100 AV Schiedam
+2500 EX Den Haag
+info@omgevingsdienst.nl
+Datum: 19 augustus 2024 www. omgevingsdienst.nl
+Onderwerp: Meld- en registratieplicht secundaire grondstoffen
+KvK: 567 62178
+IBAN: NL 74 BNGH 028 515 78 76
+Contactpersoon: 5.1.26 omgevingsdienst.nl BTW: NL8522.95.641,801
+Uw kenmerk: -
+Ons kenmerk: -
+
+Geachte 5.1 2e
+
+Het is bij u bekend dat Omgevingsdienst Ni al enige tijd zorgen heeft over de toepassing van
+secundaire grondstoffen, waaronder staalstakken. Dit heeft onder meer geleid tot een formeel
+verzoek aan de DG Bodem en Water op 5 oktober 2021. Naar aanleiding van onze signalen is uw
+ministerie met ons in gesprek gegaan over het adresseren van deze zorgen. Wij hebben hierover
+onder andere het gesprek gevoerd op directeuren-niveau in het Beleid en Uitvoering Milieu-overleg
+(BUM). Het meest recent op 4 juni jl.
+
+Omgevingsdienst NL heeft in deze overleggen gepleit voor de snelle invoering van een meldplicht, tn
+combinatie met een registratieplicht voor de gebruikers van deze stoffen. Tevens hebben wij gepleit
+om deze verplichtingen niet alleen voor staalslakken, maar ook voor andere risicovolle secundaire
+bouwstoffen in te voeren.
+
+Uw ministerie heeft op dit moment voor een andere route gekozen. 11 april 2024 is de Tweede
+Kamer geïnformeerd over het voornemen om het toezicht en de handhaving op toepassingen met
+staalslakken te versterken door het invoeren van een informatieplicht.
+
+Omgevingsdienst NL vindt dat een informatieplicht onvoldoende is om toepassingen van staalslakken
+in beeld te houden en effectief toezicht te kunnen houden op deze toepassingen. Een meldplicht
+geeft toezichthouders meer magelijkheden om direct handhavend op te treden en een aannemer de
+toepassing te laten staken. In die zin stellen wij, al is de invoering van een informatieplicht een stap
+vooruit ten opzichte van de huidige situatie, dat hiermee een kans is gemist om het toezicht op de
+toepassing van risicovolle secundaire grondstoffen te versterken.
+
+Zoals bij u bekend is, blijven daarnaast de toepassingen uit de afgelopen jaren een probleem. Omdat
+er geen inzicht is in waar deze secundaire grondstoffen zijn toegepast kan ook geen toezicht worden
+geheuden op eventuele milieuproblemen bij onjuiste toepassingen. aga
+
+fl ll [] Herijking Op dit moment Bodemregelgeving loopt het traject rond de herijking van de bodemregelgeving, en binnen dit traject ligt []
+het invoeren van een meld- en registratieplicht voor risicovolle secundaire grondstoffen opnieuw ter
+overweging voor.
+Wij stellen het op prijs dat Omgevingsdienst NL binnen dit traject aan tafel zit en zullen ons in dit
+traject opnieuw hard maken voor een meld- en registratieplicht om het toezicht op risicovolle
+secundaire grondstoffen te versterken.
+
+Met vriendelijke groet,
+
+Ruben Vlaander, voorzitter Omgevingsdienst NL
+
+5.1.2e
+
+Cc
+Interprovinciaal Overleg
+Vereniging Nederlandse Gemeenten
+Unie van Waterschappen
+
+if
+
+me Pagina 2 van 2
